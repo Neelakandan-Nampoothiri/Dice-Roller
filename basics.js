@@ -1,8 +1,5 @@
 
 
-let values=[];
-let images=[];
-
 function RollDice(){
     const numDice=document.getElementById("numDice").value;
     const DiceResult=document.getElementById("DiceResult");
